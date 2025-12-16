@@ -1,0 +1,7 @@
+playsound==1.2.2
+PyCharacterAI==2.2.50
+g4f==6.7.1
+pyaudio==0.2.14
+speechrecognition==3.14.4
+volume-control==0.9.2
+psutil==7.1.3
